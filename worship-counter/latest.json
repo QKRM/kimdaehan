@@ -1,10 +1,10 @@
 {
-  "captured_at": "2026-12-26T00:24:45.271Z",
+  "captured_at": "2026-12-26T06:24:51.503Z",
   "timezone": "Asia/Seoul",
   "source": "countapi.mileshilliard.com",
-  "total": 137204,
+  "total": 137217,
   "today": {
     "date": "2026-12-26",
-    "count": 0
+    "count": 13
   }
 }
